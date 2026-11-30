@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://ext.greektv.app/epg/epg.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz" x-tvg-url="https://ext.greektv.app/epg/epg.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz" refresh="12"
+#EXTM3U url-tvg="https://raw.githubusercontent.com/skarveem/greek-iptv/main/epg.xml.gz" x-tvg-url="https://raw.githubusercontent.com/skarveem/greek-iptv/main/epg.xml.gz" refresh="12"
 
 # ==========================================
 # 🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ (DIGEA & ΕΡΤ HD)
@@ -6,7 +6,7 @@
 #EXTINF:-1 tvg-chno="1" tvg-id="mega" tvg-name="MEGA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/mega-channel-gr.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",MEGA HD
 https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S65837586/neDzj4HuSpPr/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="2" tvg-id="MEGA.NEWS.HD.gr" tvg-name="MEGA NEWS" tvg-logo="https://i.imgur.com/Z3k7iA0.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",MEGA NEWS HD
+#EXTINF:-1 tvg-chno="2" tvg-id="mega.news" tvg-name="MEGA NEWS" tvg-logo="https://i.imgur.com/Z3k7iA0.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",MEGA NEWS HD
 https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="3" tvg-id="ant1" tvg-name="ANT1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ant1-gr.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",ANT1 HD
@@ -18,7 +18,7 @@ https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
 #EXTINF:-1 tvg-chno="5" tvg-id="star" tvg-name="STAR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/star-channel-gr.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",STAR HD
 https://livestar.siliconweb.com/starvod/star4/star4.m3u8
 
-#EXTINF:-1 tvg-chno="6" tvg-id="star" tvg-name="STAR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/star-channel-gr.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",STAR International
+#EXTINF:-1 tvg-chno="6" tvg-id="star.int" tvg-name="STAR" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/star-channel-gr.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",STAR International
 https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8
 
 #EXTINF:-1 tvg-chno="7" tvg-id="skai" tvg-name="SKAI" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/skai-tv-gr.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",SKAI HD
@@ -27,7 +27,7 @@ https://skai-live.siliconweb.com/media/cambria4/index.m3u8
 #EXTINF:-1 tvg-chno="8" tvg-id="open" tvg-name="OPEN BEYOND" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/open-tv-gr.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",OPEN BEYOND HD
 https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="9" tvg-id="MAK.TV.HD.gr" tvg-name="MAK TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/makedonia-tv-gr.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",MAK TV HD
+#EXTINF:-1 tvg-chno="9" tvg-id="mak.tv" tvg-name="MAK TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/makedonia-tv-gr.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",MAK TV HD
 https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8
 
 #EXTINF:-1 tvg-chno="10" tvg-id="ert1" tvg-name="ERT 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ert1-gr.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",ERT 1 HD
@@ -42,13 +42,13 @@ https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT3/default/index.m3u8
 #EXTINF:-1 tvg-chno="13" tvg-id="ertnews" tvg-name="ERT NEWS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ert-news-gr.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",ERT NEWS HD
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
 
-#EXTINF:-1 tvg-chno="14" tvg-id="Euronews.Greek.gr" tvg-name="Euronews Greek" tvg-logo="https://i.imgur.com/80r9j7d.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",Euronews Greek HD
+#EXTINF:-1 tvg-chno="14" tvg-id="euronews.greek" tvg-name="Euronews Greek" tvg-logo="https://i.imgur.com/80r9j7d.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",Euronews Greek HD
 https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
 
 #EXTINF:-1 tvg-chno="15" tvg-id="ertworld" tvg-name="ERT Cosmos" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/kosmos-tv-gr.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",ERT Cosmos HD
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
 
-#EXTINF:-1 tvg-chno="16" tvg-id="parliament" tvg-name="ΒΟΥΛΗ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/vouli-tv-gr.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",ΒΟΥΛΗ ΤΗΛΕΟΡΑΣΗ HD
+#EXTINF:-1 tvg-chno="16" tvg-id="vouli" tvg-name="ΒΟΥΛΗ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/vouli-tv-gr.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",ΒΟΥΛΗ ΤΗΛΕΟΡΑΣΗ HD
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8
 
 #EXTINF:-1 tvg-chno="17" tvg-id="action24" tvg-name="Action 24" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/action-24-gr.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",Action 24 HD
@@ -129,16 +129,16 @@ https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
 #EXTINF:-1 tvg-chno="60" tvg-id="rikhd" tvg-name="RIK Sat" tvg-logo="https://cybc-live-c0d88c0c0329463880899f538858-629d3a6.aldryn-media.com/images/new_rik-sat-logo.original.png" group-title="🇨🇾 ΚΥΠΡΟΣ",RIK Sat HD
 https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="61" tvg-id="Ant1.cy" tvg-name="ANT1 Cyprus" tvg-logo="https://i.imgur.com/8nE8YwB.png" group-title="🇨🇾 ΚΥΠΡΟΣ",ANT1 Cyprus HD
+#EXTINF:-1 tvg-chno="61" tvg-id="ant1cy" tvg-name="ANT1 Cyprus" tvg-logo="https://i.imgur.com/8nE8YwB.png" group-title="🇨🇾 ΚΥΠΡΟΣ",ANT1 Cyprus HD
 https://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="62" tvg-id="Sigma.cy" tvg-name="Sigma TV" tvg-logo="https://i.imgur.com/O6yS4V3.png" group-title="🇨🇾 ΚΥΠΡΟΣ",Sigma Live HD
+#EXTINF:-1 tvg-chno="62" tvg-id="sigma.cy" tvg-name="Sigma TV" tvg-logo="https://i.imgur.com/O6yS4V3.png" group-title="🇨🇾 ΚΥΠΡΟΣ",Sigma Live HD
 https://sl3.sigmatv.com/hls/live.m3u8
 
-#EXTINF:-1 tvg-chno="63" tvg-id="Omega.cy" tvg-name="Omega TV Cyprus" tvg-logo="https://i.ibb.co/QrSzNn6/31087.png" group-title="🇨🇾 ΚΥΠΡΟΣ",Omega TV Cyprus HD
+#EXTINF:-1 tvg-chno="63" tvg-id="omega.cy" tvg-name="Omega TV Cyprus" tvg-logo="https://i.ibb.co/QrSzNn6/31087.png" group-title="🇨🇾 ΚΥΠΡΟΣ",Omega TV Cyprus HD
 https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="64" tvg-id="Vergina.cy" tvg-name="Vergina Cyprus" tvg-logo="https://i.imgur.com/rM14z5m.png" group-title="🇨🇾 ΚΥΠΡΟΣ",Vergina Cyprus
+#EXTINF:-1 tvg-chno="64" tvg-id="vergina.cy" tvg-name="Vergina Cyprus" tvg-logo="https://i.imgur.com/rM14z5m.png" group-title="🇨🇾 ΚΥΠΡΟΣ",Vergina Cyprus
 https://verginanews.gr:8443/hls_live/stream2.m3u8
 
 # ==========================================
@@ -147,16 +147,16 @@ https://verginanews.gr:8443/hls_live/stream2.m3u8
 #EXTINF:-1 tvg-chno="70" tvg-id="naftemporiki" tvg-name="Naftemporiki" tvg-logo="https://i.imgur.com/Q9y0r5R.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Naftemporiki TV HD
 https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8
 
-#EXTINF:-1 tvg-chno="71" tvg-id="One.Channel.HD.gr" tvg-name="One Channel" tvg-logo="https://i.imgur.com/9GZg4N0.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",One Channel HD
+#EXTINF:-1 tvg-chno="71" tvg-id="onechannel" tvg-name="One Channel" tvg-logo="https://i.imgur.com/9GZg4N0.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",One Channel HD
 https://onechannel.siliconweb.com/one/stream/chunks.m3u8
 
 #EXTINF:-1 tvg-chno="72" tvg-id="bluesky" tvg-name="Blue Sky" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/blue-sky-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Blue Sky TV
 https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="73" tvg-id="ALERT.gr" tvg-name="Alert TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/alert-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Alert TV
+#EXTINF:-1 tvg-chno="73" tvg-id="alert" tvg-name="Alert TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/alert-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Alert TV
 https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="74" tvg-id="High.TV.gr" tvg-name="High TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/high-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",High TV Αττικής
+#EXTINF:-1 tvg-chno="74" tvg-id="hightv" tvg-name="High TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/high-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",High TV Αττικής
 https://live.streams.ovh/hightv/hightv/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="75" tvg-id="epsilon" tvg-name="Epsilon TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/epsilon-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Epsilon TV
@@ -165,73 +165,73 @@ https://neon.streams.gr:8081/epsilontv/index.m3u8
 #EXTINF:-1 tvg-chno="76" tvg-id="tv100" tvg-name="TV 100" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/tv-100-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",TV 100 Θεσσαλονίκης
 https://gwebstream.net/hls/master.m3u8
 
-#EXTINF:-1 tvg-chno="77" tvg-id="Vergina.Thessaloniki.gr" tvg-name="Vergina TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/vergina-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Vergina TV
+#EXTINF:-1 tvg-chno="77" tvg-id="vergina.gr" tvg-name="Vergina TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/vergina-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Vergina TV
 https://verginanews.gr:8443/hls_live/stream1.m3u8
 
-#EXTINF:-1 tvg-chno="78" tvg-id="Pella.TV.gr" tvg-name="Pella TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/pella-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Pella TV
+#EXTINF:-1 tvg-chno="78" tvg-id="pellatv" tvg-name="Pella TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/pella-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Pella TV
 https://video.streams.ovh:1936/pellatv/pellatv/master.m3u8
 
-#EXTINF:-1 tvg-chno="79" tvg-id="Star.Kentrikis.Ellados.gr" tvg-name="Star Kentrikis Elladas" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/star-central-greece-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Star Kentrikis Elladas HD
+#EXTINF:-1 tvg-chno="79" tvg-id="star.kentrikis" tvg-name="Star Kentrikis Elladas" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/star-central-greece-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Star Kentrikis Elladas HD
 https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8
 
 #EXTINF:-1 tvg-chno="80" tvg-id="krititv" tvg-name="Kriti TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/kriti-tv1-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Kriti TV HD
 https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="81" tvg-id="Creta.TV.gr" tvg-name="Creta TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/creta-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Creta TV
+#EXTINF:-1 tvg-chno="81" tvg-id="creta" tvg-name="Creta TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/creta-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Creta TV
 https://live.streams.ovh/tvcreta/tvcreta/chunklist.m3u8
 
 #EXTINF:-1 tvg-chno="82" tvg-id="neatv" tvg-name="Nea Tileorasi Kritis" tvg-logo="https://i.imgur.com/b5u4c7B.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Nea Tileorasi Kritis HD
 https://live.neatv.gr:8888/hls/neatv_high/index.m3u8
 
-#EXTINF:-1 tvg-chno="83" tvg-id="Ionian.TV.gr" tvg-name="Ionian TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ionian-channel-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Ionian TV HD
+#EXTINF:-1 tvg-chno="83" tvg-id="ionian" tvg-name="Ionian TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ionian-channel-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Ionian TV HD
 https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="84" tvg-id="LEPANTO.ΤΗΛΕΟΡΑΣΗ.gr" tvg-name="Lepanto TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/lepanto-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Lepanto TV
+#EXTINF:-1 tvg-chno="84" tvg-id="lepanto" tvg-name="Lepanto TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/lepanto-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Lepanto TV
 https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="85" tvg-id="Best.TV.gr" tvg-name="Best TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/best-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Best TV Πελοποννήσου
+#EXTINF:-1 tvg-chno="85" tvg-id="besttv" tvg-name="Best TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/best-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Best TV Πελοποννήσου
 https://push-int.siliconweb.com/bestTV/stream/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="86" tvg-id="Astra.TV.gr" tvg-name="Astra TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/astra-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Astra TV Θεσσαλίας
+#EXTINF:-1 tvg-chno="86" tvg-id="astratv" tvg-name="Astra TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/astra-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Astra TV Θεσσαλίας
 https://server.gointernet.gr/live/livestream.m3u8
 
-#EXTINF:-1 tvg-chno="87" tvg-id="TRT.gr" tvg-name="TRT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/trt-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",TRT Θεσσαλίας
+#EXTINF:-1 tvg-chno="87" tvg-id="trt" tvg-name="TRT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/trt-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",TRT Θεσσαλίας
 https://av.hellasnet.tv/rst/trt/main_stream.m3u8
 
-#EXTINF:-1 tvg-chno="88" tvg-id="ΑΧΕΛΩΟΣ.gr" tvg-name="Acheloos TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/acheloos-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Acheloos TV
+#EXTINF:-1 tvg-chno="88" tvg-id="acheloos" tvg-name="Acheloos TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/acheloos-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Acheloos TV
 https://acheloostv.streamings.gr/live/stream/index.m3u8
 
-#EXTINF:-1 tvg-chno="89" tvg-id="Corfu.TV.gr" tvg-name="Corfu Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/corfu-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Corfu Channel
+#EXTINF:-1 tvg-chno="89" tvg-id="corfutv" tvg-name="Corfu Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/corfu-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Corfu Channel
 https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="90" tvg-id="Center.TV.gr" tvg-name="Center TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/center-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Center TV Καβάλας
+#EXTINF:-1 tvg-chno="90" tvg-id="centertv" tvg-name="Center TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/center-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Center TV Καβάλας
 https://eu1.streams.gr:8081/centertv/index.m3u8
 
-#EXTINF:-1 tvg-chno="91" tvg-id="ENA.Channel.gr" tvg-name="ENA Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ena-channel-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",ENA Channel Καβάλας
+#EXTINF:-1 tvg-chno="91" tvg-id="enachannel" tvg-name="ENA Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ena-channel-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",ENA Channel Καβάλας
 https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="92" tvg-id="Delta.TV.gr" tvg-name="Delta TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/delta-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Delta TV Θράκης
+#EXTINF:-1 tvg-chno="92" tvg-id="deltatv" tvg-name="Delta TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/delta-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Delta TV Θράκης
 http://81.171.10.42:554/liveD/DStream.sdp/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="93" tvg-id="Aigaio.TV.gr" tvg-name="Aigaio TV" tvg-logo="https://i.imgur.com/7LfuDJi.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Aigaio TV
+#EXTINF:-1 tvg-chno="93" tvg-id="aigaiotv" tvg-name="Aigaio TV" tvg-logo="https://i.imgur.com/7LfuDJi.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Aigaio TV
 https://fr.crystalweb.net:1936/aigaiotv/aigaiotv/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="94" tvg-id="Aeolos.TV.gr" tvg-name="Aeolos TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/aeolos-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Aeolos TV Λέσβου
+#EXTINF:-1 tvg-chno="94" tvg-id="aeolos" tvg-name="Aeolos TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/aeolos-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Aeolos TV Λέσβου
 https://cdn.istoikona.com/aeolostv/live/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="95" tvg-id="Syros.TV1.gr" tvg-name="Syros TV1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/syros-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Syros TV1
+#EXTINF:-1 tvg-chno="95" tvg-id="syrostv1" tvg-name="Syros TV1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/syros-tv-gr.png" group-title="📡 ΠΕΡΙΦΕΡΕΙΑΚΑ",Syros TV1
 https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8
 
 # ==========================================
 # 🎵 ΜΟΥΣΙΚΑ
 # ==========================================
-#EXTINF:-1 tvg-chno="100" tvg-id="Panik.TV.gr" tvg-name="Panik TV" tvg-logo="https://i.imgur.com/v8tT48c.png" group-title="🎵 ΜΟΥΣΙΚΑ",Panik TV HD (1080p)
+#EXTINF:-1 tvg-chno="100" tvg-id="panik" tvg-name="Panik TV" tvg-logo="https://i.imgur.com/v8tT48c.png" group-title="🎵 ΜΟΥΣΙΚΑ",Panik TV HD (1080p)
 https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
 
 # ==========================================
 # ✝️ ΘΡΗΣΚΕΥΤΙΚΑ
 # ==========================================
-#EXTINF:-1 tvg-chno="110" tvg-id="4E.gr" tvg-name="4E TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/4e-tv-gr.png" group-title="✝️ ΘΡΗΣΚΕΥΤΙΚΑ",4E Εκκλησιαστική Τηλεόραση
+#EXTINF:-1 tvg-chno="110" tvg-id="4e" tvg-name="4E TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/4e-tv-gr.png" group-title="✝️ ΘΡΗΣΚΕΥΤΙΚΑ",4E Εκκλησιαστική Τηλεόραση
 http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="111" tvg-id="Ecclesia.gr" tvg-name="Ecclesia TV" tvg-logo="https://i.imgur.com/Kz8j8uD.png" group-title="✝️ ΘΡΗΣΚΕΥΤΙΚΑ",Ecclesia TV
