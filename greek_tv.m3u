@@ -4,6 +4,9 @@
 # 🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ (DIGEA & ΕΡΤ HD)
 # ==========================================
 #EXTINF:-1 tvg-id="mega" tvg-name="MEGA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/mega-channel-gr.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",MEGA HD
+https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S65837586/neDzj4HuSpPr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="meganews" tvg-name="MEGA News" tvg-logo="https://raw.githubusercontent.com/nickstamp93/GymWorkoutMate/i/app/src/main/assets/img/ch/meganews.webp" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",MEGA News HD
 https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ant1" tvg-name="ANT1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ant1-gr.png" group-title="🇬🇷 ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",ANT1 HD
